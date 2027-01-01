@@ -1,0 +1,1207 @@
+{
+    "cdnList": [
+        {
+            "url": "https://pcdownload-aliyun.aki-game.com/",
+            "P": 8714,
+            "K2": 1,
+            "K1": 1
+        },
+        {
+            "url": "https://pcdownload-qcloud.aki-game.com/",
+            "P": 7031,
+            "K2": 1,
+            "K1": 1
+        },
+        {
+            "url": "https://pcdownload-huoshan.aki-game.com/",
+            "P": 1677,
+            "K2": 1,
+            "K1": 1
+        }
+    ],
+    "resourcePacks": {
+        "uhd": {
+            "version": "4.0.3",
+            "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/indexFile.json",
+            "indexFileMd5": "85cd45517b4d69a6ad4f761cdb1c4394",
+            "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+            "size": 77795486131,
+            "unCompressSize": 77795486131,
+            "patchType": "hotFix",
+            "patchConfig": [
+                {
+                    "version": "4.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/4.0.2/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "3.7.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/3.7.0/indexFile.json",
+                    "indexFileMd5": "b4c730f9470e23d496db809628f07db7",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/uhd/3.7.0/resources",
+                    "size": 20963932730,
+                    "unCompressSize": 7643648564,
+                    "ext": {
+                        "requiredDiskSpace": 34882320881,
+                        "deltaSize": 7519974483,
+                        "maxFileSize": 4450088431
+                    }
+                },
+                {
+                    "version": "4.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/4.0.0/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.1/c6fb640911ff433db8c8f0d08676f935/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "3.8.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/3.8.0/indexFile.json",
+                    "indexFileMd5": "e11bf06746b07612a8a4c2877c62ddf5",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/uhd/3.8.0/resources",
+                    "size": 19284960320,
+                    "unCompressSize": 7643648564,
+                    "ext": {
+                        "requiredDiskSpace": 34140915921,
+                        "deltaSize": 5964681727,
+                        "maxFileSize": 4450088431
+                    }
+                },
+                {
+                    "version": "3.7.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/3.7.1/indexFile.json",
+                    "indexFileMd5": "9ce2e946078aa0ece0557884644658c6",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/uhd/3.7.1/resources",
+                    "size": 20963932730,
+                    "unCompressSize": 7643648564,
+                    "ext": {
+                        "requiredDiskSpace": 34882320881,
+                        "deltaSize": 7519974483,
+                        "maxFileSize": 4450088431
+                    }
+                },
+                {
+                    "version": "4.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/4.0.1/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "0.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/uhd/0.0.1/indexFile.json",
+                    "indexFileMd5": "4e0f49b4485b73c933f2a1daaf16fe05",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 77795486131,
+                    "unCompressSize": 77795486131,
+                    "ext": {}
+                }
+            ]
+        },
+        "sd": {
+            "version": "4.0.3",
+            "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/indexFile.json",
+            "indexFileMd5": "e2361ef230c12345642f3fdd0a1bf4fa",
+            "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+            "size": 25714820446,
+            "unCompressSize": 25714820446,
+            "patchType": "hotFix",
+            "patchConfig": [
+                {
+                    "version": "4.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/4.0.2/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "3.7.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/3.7.0/indexFile.json",
+                    "indexFileMd5": "a1026ce8d091463900305c5aa2d633d8",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/sd/3.7.0/resources",
+                    "size": 9108523590,
+                    "unCompressSize": 3136803577,
+                    "ext": {
+                        "requiredDiskSpace": 8692980080,
+                        "deltaSize": 2790700067,
+                        "maxFileSize": 2137698303
+                    }
+                },
+                {
+                    "version": "4.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/4.0.0/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.1/c6fb640911ff433db8c8f0d08676f935/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "3.8.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/3.8.0/indexFile.json",
+                    "indexFileMd5": "2fba1c059191a2798a3c7b1f458deb26",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/sd/3.8.0/resources",
+                    "size": 8366985812,
+                    "unCompressSize": 3136803577,
+                    "ext": {
+                        "requiredDiskSpace": 8437488080,
+                        "deltaSize": 2663982476,
+                        "maxFileSize": 2137698303
+                    }
+                },
+                {
+                    "version": "3.7.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/3.7.1/indexFile.json",
+                    "indexFileMd5": "ec0e52d5afa5c1c0daed2095cdd4a388",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/sd/3.7.1/resources",
+                    "size": 9108523590,
+                    "unCompressSize": 3136803577,
+                    "ext": {
+                        "requiredDiskSpace": 8692980080,
+                        "deltaSize": 2790700067,
+                        "maxFileSize": 2137698303
+                    }
+                },
+                {
+                    "version": "4.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/4.0.1/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "0.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/sd/0.0.1/indexFile.json",
+                    "indexFileMd5": "034307f57b34c2329dfef2b969982afa",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 25714820446,
+                    "unCompressSize": 25714820446,
+                    "ext": {}
+                }
+            ]
+        },
+        "hd": {
+            "version": "4.0.3",
+            "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/indexFile.json",
+            "indexFileMd5": "68a3d22391b6226d2c58a79f0efbeb2a",
+            "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+            "size": 53761252559,
+            "unCompressSize": 53761252559,
+            "patchType": "hotFix",
+            "patchConfig": [
+                {
+                    "version": "4.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/4.0.2/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "3.7.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/3.7.0/indexFile.json",
+                    "indexFileMd5": "024e7675658493c2cc6f4af27a686464",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/hd/3.7.0/resources",
+                    "size": 16724916108,
+                    "unCompressSize": 4921944551,
+                    "ext": {
+                        "requiredDiskSpace": 24048343868,
+                        "deltaSize": 6905332071,
+                        "maxFileSize": 3554819055
+                    }
+                },
+                {
+                    "version": "4.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/4.0.0/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.1/c6fb640911ff433db8c8f0d08676f935/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "3.8.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/3.8.0/indexFile.json",
+                    "indexFileMd5": "bad9f67e8e936fb7eb0635c7264259ce",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/hd/3.8.0/resources",
+                    "size": 15531170114,
+                    "unCompressSize": 4921944551,
+                    "ext": {
+                        "requiredDiskSpace": 23585797964,
+                        "deltaSize": 6011903696,
+                        "maxFileSize": 3554819055
+                    }
+                },
+                {
+                    "version": "3.7.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/3.7.1/indexFile.json",
+                    "indexFileMd5": "50dfb300fdffb394144498bd9b26aea0",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/hd/3.7.1/resources",
+                    "size": 16724916108,
+                    "unCompressSize": 4921944551,
+                    "ext": {
+                        "requiredDiskSpace": 24048343868,
+                        "deltaSize": 6905332071,
+                        "maxFileSize": 3554819055
+                    }
+                },
+                {
+                    "version": "4.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/4.0.1/indexFile.json",
+                    "indexFileMd5": "5783a444f55b6fe0609464e1418cb932",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 0,
+                    "unCompressSize": 0,
+                    "ext": {}
+                },
+                {
+                    "version": "0.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/hd/0.0.1/indexFile.json",
+                    "indexFileMd5": "2e2a3d11f26ed04488d625052f5bd728",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 53761252559,
+                    "unCompressSize": 53761252559,
+                    "ext": {}
+                }
+            ]
+        },
+        "common": {
+            "version": "4.0.3",
+            "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/indexFile.json",
+            "indexFileMd5": "55a3f6b8de310ed6e24ac96de35d25e7",
+            "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+            "size": 47771960619,
+            "unCompressSize": 47771960619,
+            "patchType": "hotFix",
+            "patchConfig": [
+                {
+                    "version": "0.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/0.0.1/indexFile.json",
+                    "indexFileMd5": "bcb4ccbcc00c8325a65ba07f6008e7db",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47373712717,
+                    "unCompressSize": 47373712717,
+                    "ext": {}
+                },
+                {
+                    "version": "3.5.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.5.0/indexFile.json",
+                    "indexFileMd5": "bc6a01efa98359dabfa9d2320becde1b",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47190736984,
+                    "unCompressSize": 47190736984,
+                    "ext": {}
+                },
+                {
+                    "version": "3.7.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.7.0/indexFile.json",
+                    "indexFileMd5": "d4b72693d4ef58285cef126ea47ef1e1",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/common/3.7.0/resources",
+                    "size": 20522785596,
+                    "unCompressSize": 5478281978,
+                    "ext": {
+                        "requiredDiskSpace": 11139078273,
+                        "deltaSize": 3210898996,
+                        "maxFileSize": 2964972921
+                    }
+                },
+                {
+                    "version": "3.5.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.5.2/indexFile.json",
+                    "indexFileMd5": "758fd579fb7c5a38e6d691d381922c20",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47186536923,
+                    "unCompressSize": 47186536923,
+                    "ext": {}
+                },
+                {
+                    "version": "3.7.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.7.1/indexFile.json",
+                    "indexFileMd5": "dbd9a40ad73f14100394389661e92079",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/common/3.7.1/resources",
+                    "size": 20520605988,
+                    "unCompressSize": 5478281978,
+                    "ext": {
+                        "requiredDiskSpace": 11139078273,
+                        "deltaSize": 3208695940,
+                        "maxFileSize": 2964972921
+                    }
+                },
+                {
+                    "version": "3.5.3",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.5.3/indexFile.json",
+                    "indexFileMd5": "758fd579fb7c5a38e6d691d381922c20",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47186536923,
+                    "unCompressSize": 47186536923,
+                    "ext": {}
+                },
+                {
+                    "version": "3.1.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.1.0/indexFile.json",
+                    "indexFileMd5": "24734d53f7a2e24d277a0346ef937db9",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409163260,
+                    "unCompressSize": 47409163260,
+                    "ext": {}
+                },
+                {
+                    "version": "3.3.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.3.0/indexFile.json",
+                    "indexFileMd5": "9b045daced5554ab23c74cfff4dbe103",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47393710697,
+                    "unCompressSize": 47393710697,
+                    "ext": {}
+                },
+                {
+                    "version": "3.1.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.1.2/indexFile.json",
+                    "indexFileMd5": "24734d53f7a2e24d277a0346ef937db9",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409163260,
+                    "unCompressSize": 47409163260,
+                    "ext": {}
+                },
+                {
+                    "version": "3.1.3",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.1.3/indexFile.json",
+                    "indexFileMd5": "24734d53f7a2e24d277a0346ef937db9",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409163260,
+                    "unCompressSize": 47409163260,
+                    "ext": {}
+                },
+                {
+                    "version": "2.1.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.1.0/indexFile.json",
+                    "indexFileMd5": "3d2b8b5b4ad2cc4a530e545f5e581dd1",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065362,
+                    "unCompressSize": 47610065362,
+                    "ext": {}
+                },
+                {
+                    "version": "2.5.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.5.1/indexFile.json",
+                    "indexFileMd5": "b1d97f6c1d54c9fb15d6937d0b1ed194",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595538988,
+                    "unCompressSize": 47595538988,
+                    "ext": {}
+                },
+                {
+                    "version": "2.7.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.7.0/indexFile.json",
+                    "indexFileMd5": "6284520f86ca20cb82792ba987132cc7",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47416012300,
+                    "unCompressSize": 47416012300,
+                    "ext": {}
+                },
+                {
+                    "version": "2.3.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.3.1/indexFile.json",
+                    "indexFileMd5": "e0418304353d7190d9b77b36722dc3d2",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595539102,
+                    "unCompressSize": 47595539102,
+                    "ext": {}
+                },
+                {
+                    "version": "2.5.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.5.0/indexFile.json",
+                    "indexFileMd5": "b1d97f6c1d54c9fb15d6937d0b1ed194",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595538988,
+                    "unCompressSize": 47595538988,
+                    "ext": {}
+                },
+                {
+                    "version": "2.1.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.1.1/indexFile.json",
+                    "indexFileMd5": "bd6fc0cb2daf585b35288cba0d2d1088",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595539102,
+                    "unCompressSize": 47595539102,
+                    "ext": {}
+                },
+                {
+                    "version": "2.3.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.3.0/indexFile.json",
+                    "indexFileMd5": "e0418304353d7190d9b77b36722dc3d2",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595539102,
+                    "unCompressSize": 47595539102,
+                    "ext": {}
+                },
+                {
+                    "version": "1.3.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.3.0/indexFile.json",
+                    "indexFileMd5": "09fcf3811a66a564fca76b3f587cddd8",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610145782,
+                    "unCompressSize": 47610145782,
+                    "ext": {}
+                },
+                {
+                    "version": "1.1.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.1.0/indexFile.json",
+                    "indexFileMd5": "72d2c63c2f88e1542c56e7fe02f84920",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47624149546,
+                    "unCompressSize": 47624149546,
+                    "ext": {}
+                },
+                {
+                    "version": "4.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/4.0.2/indexFile.json",
+                    "indexFileMd5": "aebc0ad34fa68ce9f5ce9943a34f899d",
+                    "baseUrl": "launcher/game/G152/10003/4.0.2/57b420b9d35c47a7b6f52cd7c3c42720/zip/",
+                    "size": 799660512,
+                    "unCompressSize": 799660512,
+                    "ext": {}
+                },
+                {
+                    "version": "4.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/4.0.0/indexFile.json",
+                    "indexFileMd5": "e6a7bdc4010472510705dff3d5ca3a80",
+                    "baseUrl": "launcher/game/G152/10003/4.0.1/c6fb640911ff433db8c8f0d08676f935/zip/",
+                    "size": 973802356,
+                    "unCompressSize": 973802356,
+                    "ext": {}
+                },
+                {
+                    "version": "4.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/4.0.1/indexFile.json",
+                    "indexFileMd5": "43e1b9d43de5b62385ab67f9b3c575ac",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 973802356,
+                    "unCompressSize": 973802356,
+                    "ext": {}
+                },
+                {
+                    "version": "3.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.0.0/indexFile.json",
+                    "indexFileMd5": "0121227c7eebbe54016978c2918041a0",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409165300,
+                    "unCompressSize": 47409165300,
+                    "ext": {}
+                },
+                {
+                    "version": "3.4.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.4.1/indexFile.json",
+                    "indexFileMd5": "fd70842491bfff64833fa70a7e950371",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47307019281,
+                    "unCompressSize": 47307019281,
+                    "ext": {}
+                },
+                {
+                    "version": "3.6.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.6.0/indexFile.json",
+                    "indexFileMd5": "8a676e75ea0896af78f518ddb2a7a673",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47186536923,
+                    "unCompressSize": 47186536923,
+                    "ext": {}
+                },
+                {
+                    "version": "3.6.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.6.1/indexFile.json",
+                    "indexFileMd5": "164c46061f461971b434ad68d27e82d2",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47114539077,
+                    "unCompressSize": 47114539077,
+                    "ext": {}
+                },
+                {
+                    "version": "3.8.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.8.0/indexFile.json",
+                    "indexFileMd5": "be0f0e0c922aef0e1856f8f70fd518e7",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/common/3.8.0/resources",
+                    "size": 17660686342,
+                    "unCompressSize": 3645776663,
+                    "ext": {
+                        "requiredDiskSpace": 10891220148,
+                        "deltaSize": 3364797947,
+                        "maxFileSize": 2724911507
+                    }
+                },
+                {
+                    "version": "3.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.0.1/indexFile.json",
+                    "indexFileMd5": "0121227c7eebbe54016978c2918041a0",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409165300,
+                    "unCompressSize": 47409165300,
+                    "ext": {}
+                },
+                {
+                    "version": "3.2.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.2.0/indexFile.json",
+                    "indexFileMd5": "7c2f062e9ea492840e47e997aeb2be1d",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47399252620,
+                    "unCompressSize": 47399252620,
+                    "ext": {}
+                },
+                {
+                    "version": "3.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.0.2/indexFile.json",
+                    "indexFileMd5": "0121227c7eebbe54016978c2918041a0",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409165300,
+                    "unCompressSize": 47409165300,
+                    "ext": {}
+                },
+                {
+                    "version": "3.2.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.2.1/indexFile.json",
+                    "indexFileMd5": "7c2f062e9ea492840e47e997aeb2be1d",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47399252620,
+                    "unCompressSize": 47399252620,
+                    "ext": {}
+                },
+                {
+                    "version": "3.0.3",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.0.3/indexFile.json",
+                    "indexFileMd5": "0121227c7eebbe54016978c2918041a0",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409165300,
+                    "unCompressSize": 47409165300,
+                    "ext": {}
+                },
+                {
+                    "version": "3.4.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.4.0/indexFile.json",
+                    "indexFileMd5": "0c98d94dd40ff1def5933bf7e4718d03",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47307038827,
+                    "unCompressSize": 47307038827,
+                    "ext": {}
+                },
+                {
+                    "version": "3.2.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/3.2.2/indexFile.json",
+                    "indexFileMd5": "1d93bdcb66b584fa22a3f6285b112345",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47399247121,
+                    "unCompressSize": 47399247121,
+                    "ext": {}
+                },
+                {
+                    "version": "2.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.0.0/indexFile.json",
+                    "indexFileMd5": "aebea357923287030b6b31004202980c",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065385,
+                    "unCompressSize": 47610065385,
+                    "ext": {}
+                },
+                {
+                    "version": "2.0.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.0.1/indexFile.json",
+                    "indexFileMd5": "aebea357923287030b6b31004202980c",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065385,
+                    "unCompressSize": 47610065385,
+                    "ext": {}
+                },
+                {
+                    "version": "2.8.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.8.0/indexFile.json",
+                    "indexFileMd5": "e7ac17aed5855520e4357539d0d2b79f",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47409336636,
+                    "unCompressSize": 47409336636,
+                    "ext": {}
+                },
+                {
+                    "version": "2.6.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.6.2/indexFile.json",
+                    "indexFileMd5": "f0ac0d554e3695da64e3ae4e6a9676c4",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47416012300,
+                    "unCompressSize": 47416012300,
+                    "ext": {}
+                },
+                {
+                    "version": "2.6.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.6.0/indexFile.json",
+                    "indexFileMd5": "98276bf680a2151306ac55f684d7abf8",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595538988,
+                    "unCompressSize": 47595538988,
+                    "ext": {}
+                },
+                {
+                    "version": "2.6.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.6.1/indexFile.json",
+                    "indexFileMd5": "f0ac0d554e3695da64e3ae4e6a9676c4",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47416012300,
+                    "unCompressSize": 47416012300,
+                    "ext": {}
+                },
+                {
+                    "version": "2.4.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.4.0/indexFile.json",
+                    "indexFileMd5": "52b9a2d1cdcabb58bb1e94d0af8de1ca",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595538988,
+                    "unCompressSize": 47595538988,
+                    "ext": {}
+                },
+                {
+                    "version": "2.4.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.4.1/indexFile.json",
+                    "indexFileMd5": "52b9a2d1cdcabb58bb1e94d0af8de1ca",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595538988,
+                    "unCompressSize": 47595538988,
+                    "ext": {}
+                },
+                {
+                    "version": "2.2.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.2.0/indexFile.json",
+                    "indexFileMd5": "b63b149940d163f55223ebb0eabc923e",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595539102,
+                    "unCompressSize": 47595539102,
+                    "ext": {}
+                },
+                {
+                    "version": "2.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.0.2/indexFile.json",
+                    "indexFileMd5": "aebea357923287030b6b31004202980c",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065385,
+                    "unCompressSize": 47610065385,
+                    "ext": {}
+                },
+                {
+                    "version": "2.2.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.2.1/indexFile.json",
+                    "indexFileMd5": "b63b149940d163f55223ebb0eabc923e",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47595539102,
+                    "unCompressSize": 47595539102,
+                    "ext": {}
+                },
+                {
+                    "version": "2.0.3",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/2.0.3/indexFile.json",
+                    "indexFileMd5": "aebea357923287030b6b31004202980c",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065385,
+                    "unCompressSize": 47610065385,
+                    "ext": {}
+                },
+                {
+                    "version": "1.4.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.4.0/indexFile.json",
+                    "indexFileMd5": "41086e33c85abfecdbddfd89a1c55974",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610144821,
+                    "unCompressSize": 47610144821,
+                    "ext": {}
+                },
+                {
+                    "version": "1.4.1",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.4.1/indexFile.json",
+                    "indexFileMd5": "41086e33c85abfecdbddfd89a1c55974",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610144821,
+                    "unCompressSize": 47610144821,
+                    "ext": {}
+                },
+                {
+                    "version": "1.4.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.4.2/indexFile.json",
+                    "indexFileMd5": "d17385b6ff1728b923a0cd24e3884d71",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065385,
+                    "unCompressSize": 47610065385,
+                    "ext": {}
+                },
+                {
+                    "version": "1.4.3",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.4.3/indexFile.json",
+                    "indexFileMd5": "d17385b6ff1728b923a0cd24e3884d71",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610065385,
+                    "unCompressSize": 47610065385,
+                    "ext": {}
+                },
+                {
+                    "version": "1.0.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.0.0/indexFile.json",
+                    "indexFileMd5": "5c1ab532bae21d14b1a4fc0945cf02d5",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47626371554,
+                    "unCompressSize": 47626371554,
+                    "ext": {}
+                },
+                {
+                    "version": "1.2.0",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.2.0/indexFile.json",
+                    "indexFileMd5": "78ec652a39c73d81f6cc24f3744f2b3d",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47610145782,
+                    "unCompressSize": 47610145782,
+                    "ext": {}
+                },
+                {
+                    "version": "1.0.2",
+                    "indexFile": "launcher/game/G152/10003/4.0.3/cdfc335c77664a2e847f587312269f48/common/1.0.2/indexFile.json",
+                    "indexFileMd5": "5c1ab532bae21d14b1a4fc0945cf02d5",
+                    "baseUrl": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip/",
+                    "size": 47626371554,
+                    "unCompressSize": 47626371554,
+                    "ext": {}
+                }
+            ]
+        }
+    },
+    "bundles": {
+        "HD": {
+            "resourcePacks": [
+                "common",
+                "hd"
+            ],
+            "config": {
+                "displayName": {},
+                "recommendGpu": [
+                    "NVIDIA GeForce RTX 3060",
+                    "NVIDIA GeForce RTX 4060",
+                    "NVIDIA GeForce RTX 5070 Laptop GPU",
+                    "NVIDIA GeForce RTX 5060 Laptop GPU",
+                    "NVIDIA GeForce RTX 4060 Ti",
+                    "NVIDIA GeForce RTX 5050 Laptop GPU",
+                    "NVIDIA GeForce RTX 5060",
+                    "NVIDIA GeForce RTX 2060",
+                    "NVIDIA GeForce RTX 3060 Ti",
+                    "NVIDIA GeForce RTX 3070",
+                    "NVIDIA GeForce RTX 5060 Ti",
+                    "NVIDIA GeForce RTX 4070 Laptop GPU",
+                    "NVIDIA GeForce RTX 4060 Laptop GPU",
+                    "AMD Radeon RX 6750 GRE 10GB",
+                    "NVIDIA GeForce RTX 3080",
+                    "NVIDIA GeForce RTX 3070 Ti",
+                    "NVIDIA GeForce RTX 2060 SUPER",
+                    "NVIDIA GeForce RTX 4050 Laptop GPU",
+                    "AMD Radeon RX 6750 GRE 12GB",
+                    "NVIDIA GeForce RTX 3080 Laptop GPU",
+                    "NVIDIA GeForce RTX 2070",
+                    "AMD Radeon RX 6650 XT",
+                    "NVIDIA GeForce RTX 2070 SUPER",
+                    "AMD Radeon RX 7650 GRE",
+                    "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+                    "AMD Radeon RX 6600",
+                    "AMD Radeon RX 5700 XT",
+                    "AMD Radeon RX 6750 XT",
+                    "AMD Radeon RX 6700 XT",
+                    "AMD Radeon RX 6600 XT",
+                    "NVIDIA GeForce RTX 3080 Ti",
+                    "NVIDIA GeForce RTX 3070 Laptop GPU",
+                    "Intel(R) Arc(TM) B580 Graphics",
+                    "NVIDIA GeForce RTX 2050",
+                    "AMD Radeon RX 5600 XT",
+                    "NVIDIA GeForce RTX 2080",
+                    "AMD Radeon RX 6800 XT",
+                    "NVIDIA GeForce RTX 2080 SUPER",
+                    "NVIDIA GeForce GTX 1080",
+                    "NVIDIA GeForce RTX 3060 Laptop GPU",
+                    "NVIDIA GeForce RTX 2080 Ti",
+                    "NVIDIA GeForce GTX 1080 Ti",
+                    "AMD Radeon RX 7600",
+                    "NVIDIA GeForce RTX 3090",
+                    "NVIDIA GeForce RTX 5050"
+                ],
+                "experiment": {
+                    "res_check": {
+                        "fileSizeCheckSwitch": "1",
+                        "fileChunkCheckSwitch": "1",
+                        "resValidCheckTimeOut": "10",
+                        "fileCheckWhiteListConfig": "Client/Config/RTX.json:Engine/Plugins/Runtime/Nvidia/Streamline/Binaries/ThirdParty/Win64/sl.pcl.dll:Engine/Extras/Redist/en-us/UE4PrereqSetup_x64.exe:Client/Saved/"
+                    },
+                    "download": {
+                        "downloadReadBlockTimeout": "30",
+                        "downloadCdnSelectTestDuration": "5000"
+                    },
+                    "apply": {
+                        "applyMethodFeature": "group"
+                    },
+                    "repair": {
+                        "directoryIntegrityCheckList": "[{\"dir\":\"Client/Content/Paks\",\"exts\":[\"pak\",\"sig\"],\"recursive\":true}]",
+                        "repairFileCheckWhiteListConfig": "Client/Saved/"
+                    },
+                    "mainButton": {
+                        "exitGameEntry": "1"
+                    },
+                    "gpuDriverPrompt": {
+                        "enabled": "1",
+                        "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
+                    }
+                },
+                "RHIOptionSwitch": 1,
+                "RHIOptionList": [
+                    {
+                        "cmdOption": "",
+                        "isShow": 0,
+                        "text": {}
+                    },
+                    {
+                        "cmdOption": "-dx11",
+                        "isShow": 1,
+                        "text": {
+                            "zh-Hans": "使用DX11启动（游戏异常时选择）",
+                            "en": "Launch with DirectX 11 (in case of game anomalies)",
+                            "ja": "DX11で起動（不具合発生時に選択）",
+                            "ko": "DX11로 시작하기 (게임 에러 시 선택)",
+                            "zh-Hant": "使用DX11啟動（遊戲異常時選擇）",
+                            "ru": "Запустить с DirectX 11 (при возникновении проблем в игре)",
+                            "de": "Start mit DX11 (bei Anomalie)",
+                            "es": "Iniciar con DirectX 11 (si hay problemas)",
+                            "pt-BR": "Executar com DirectX 11 (em caso de anomalias no jogo)",
+                            "th": "ใช้ DX11 ในการเปิดเกม (ใช้ตอนเกมผิดปกติ)",
+                            "fr": "Démarrer en DX11 (à choisir en cas d'anomalie)"
+                        }
+                    }
+                ],
+                "commandSwitch": 1,
+                "commandList": [
+                    {
+                        "default": 0,
+                        "id": "945b1b04e6",
+                        "cmd": "-slno",
+                        "text": {
+                            "zh-Hans": "禁用DLSS（游戏异常时选择）"
+                        }
+                    }
+                ]
+            }
+        },
+        "SD": {
+            "resourcePacks": [
+                "common",
+                "sd"
+            ],
+            "config": {
+                "displayName": {},
+                "recommendGpu": [
+                    "NVIDIA GeForce GTX 1650",
+                    "Intel(R) Iris(R) Xe Graphics",
+                    "AMD Radeon(TM) Graphics",
+                    "NVIDIA GeForce GTX 1660 Ti",
+                    "NVIDIA GeForce GTX 1050 Ti",
+                    "NVIDIA GeForce GTX 1650 Ti",
+                    "NVIDIA GeForce GTX 1660 SUPER",
+                    "Intel(R) UHD Graphics",
+                    "AMD Radeon 780M Graphics",
+                    "NVIDIA GeForce GTX 1060 6GB",
+                    "Intel(R) Arc(TM) Graphics",
+                    "NVIDIA GeForce RTX 3050",
+                    "NVIDIA GeForce GTX 1660",
+                    "AMD Radeon RX 580 2048SP",
+                    "NVIDIA GeForce GTX 1060 3GB",
+                    "NVIDIA GeForce GTX 1050",
+                    "NVIDIA GeForce GTX 1060 5GB",
+                    "NVIDIA GeForce GTX 1060",
+                    "NVIDIA GeForce MX450",
+                    "AMD Radeon RX 6500 XT",
+                    "NVIDIA GeForce GTX 1070",
+                    "AMD Radeon(TM) 780M",
+                    "NVIDIA GeForce GTX 750 Ti",
+                    "NVIDIA GeForce GTX 960",
+                    "NVIDIA Tesla P4",
+                    "NVIDIA GeForce GTX 1070 Ti",
+                    "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+                    "Intel(R) Arc(TM) 130T GPU (16GB)",
+                    "AMD Radeon (TM) Graphics",
+                    "AMD Radeon RX590 GME",
+                    "NVIDIA GeForce MX350",
+                    "NVIDIA GeForce RTX 3050 Laptop GPU",
+                    "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+                    "AMD Radeon Graphics",
+                    "Intel(R) Graphics",
+                    "Radeon RX 580 Series",
+                    "NVIDIA GeForce GTX 750",
+                    "NVIDIA P106-100 (RainCandy Technology)",
+                    "Radeon RX 580 Series",
+                    "Radeon RX550/550 Series",
+                    "Radeon RX 570 Series",
+                    "NVIDIA GeForce GTX 1650 SUPER",
+                    "NVIDIA GeForce GT 1030",
+                    "NVIDIA GeForce GTX 1060 6G",
+                    "Intel(R) UHD Graphics 730",
+                    "NVIDIA GeForce GTX 970"
+                ],
+                "experiment": {
+                    "res_check": {
+                        "fileSizeCheckSwitch": "1",
+                        "fileChunkCheckSwitch": "1",
+                        "resValidCheckTimeOut": "10",
+                        "fileCheckWhiteListConfig": "Client/Config/RTX.json:Engine/Plugins/Runtime/Nvidia/Streamline/Binaries/ThirdParty/Win64/sl.pcl.dll:Engine/Extras/Redist/en-us/UE4PrereqSetup_x64.exe:Client/Saved/"
+                    },
+                    "download": {
+                        "downloadReadBlockTimeout": "30",
+                        "downloadCdnSelectTestDuration": "5000"
+                    },
+                    "apply": {
+                        "applyMethodFeature": "group"
+                    },
+                    "repair": {
+                        "directoryIntegrityCheckList": "[{\"dir\":\"Client/Content/Paks\",\"exts\":[\"pak\",\"sig\"],\"recursive\":true}]",
+                        "repairFileCheckWhiteListConfig": "Client/Saved/"
+                    },
+                    "mainButton": {
+                        "exitGameEntry": "1"
+                    },
+                    "gpuDriverPrompt": {
+                        "enabled": "1",
+                        "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
+                    }
+                },
+                "RHIOptionSwitch": 1,
+                "RHIOptionList": [
+                    {
+                        "cmdOption": "",
+                        "isShow": 0,
+                        "text": {}
+                    },
+                    {
+                        "cmdOption": "-dx11",
+                        "isShow": 1,
+                        "text": {
+                            "zh-Hans": "使用DX11启动（游戏异常时选择）",
+                            "en": "Launch with DirectX 11 (in case of game anomalies)",
+                            "ja": "DX11で起動（不具合発生時に選択）",
+                            "ko": "DX11로 시작하기 (게임 에러 시 선택)",
+                            "zh-Hant": "使用DX11啟動（遊戲異常時選擇）",
+                            "ru": "Запустить с DirectX 11 (при возникновении проблем в игре)",
+                            "de": "Start mit DX11 (bei Anomalie)",
+                            "es": "Iniciar con DirectX 11 (si hay problemas)",
+                            "pt-BR": "Executar com DirectX 11 (em caso de anomalias no jogo)",
+                            "th": "ใช้ DX11 ในการเปิดเกม (ใช้ตอนเกมผิดปกติ)",
+                            "fr": "Démarrer en DX11 (à choisir en cas d'anomalie)"
+                        }
+                    }
+                ],
+                "commandSwitch": 1,
+                "commandList": [
+                    {
+                        "default": 0,
+                        "id": "945b1b04e6",
+                        "cmd": "-slno",
+                        "text": {
+                            "zh-Hans": "禁用DLSS（游戏异常时选择）"
+                        }
+                    }
+                ]
+            }
+        },
+        "UHD": {
+            "resourcePacks": [
+                "common",
+                "uhd"
+            ],
+            "config": {
+                "displayName": {},
+                "recommendGpu": [
+                    "NVIDIA GeForce RTX 5080 Laptop GPU",
+                    "NVIDIA GeForce RTX 4070",
+                    "NVIDIA GeForce RTX 5070",
+                    "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+                    "NVIDIA GeForce RTX 4090 Laptop GPU",
+                    "NVIDIA GeForce RTX 4070 SUPER",
+                    "NVIDIA GeForce RTX 4080 Laptop GPU",
+                    "NVIDIA GeForce RTX 5070 Ti",
+                    "NVIDIA GeForce RTX 4070 Ti",
+                    "NVIDIA GeForce RTX 5080",
+                    "NVIDIA GeForce RTX 4070 Ti SUPER",
+                    "NVIDIA GeForce RTX 4080 SUPER",
+                    "AMD Radeon RX 7800 XT",
+                    "AMD Radeon RX 9070 XT",
+                    "NVIDIA GeForce RTX 4090",
+                    "NVIDIA GeForce RTX 4080",
+                    "AMD Radeon RX 7700 XT",
+                    "AMD Radeon RX 7900 XTX",
+                    "AMD Radeon RX 7900 XT",
+                    "AMD Radeon RX 9060 XT",
+                    "NVIDIA GeForce RTX 5090",
+                    "AMD Radeon RX 9070",
+                    "AMD Radeon RX 9070 GRE",
+                    "NVIDIA GeForce RTX 5090 D v2",
+                    "NVIDIA GeForce RTX 5090 D"
+                ],
+                "experiment": {
+                    "res_check": {
+                        "fileSizeCheckSwitch": "1",
+                        "fileChunkCheckSwitch": "1",
+                        "resValidCheckTimeOut": "10",
+                        "fileCheckWhiteListConfig": "Client/Config/RTX.json:Engine/Plugins/Runtime/Nvidia/Streamline/Binaries/ThirdParty/Win64/sl.pcl.dll:Engine/Extras/Redist/en-us/UE4PrereqSetup_x64.exe:Client/Saved/"
+                    },
+                    "download": {
+                        "downloadReadBlockTimeout": "30",
+                        "downloadCdnSelectTestDuration": "5000"
+                    },
+                    "apply": {
+                        "applyMethodFeature": "group"
+                    },
+                    "repair": {
+                        "directoryIntegrityCheckList": "[{\"dir\":\"Client/Content/Paks\",\"exts\":[\"pak\",\"sig\"],\"recursive\":true}]",
+                        "repairFileCheckWhiteListConfig": "Client/Saved/"
+                    },
+                    "mainButton": {
+                        "exitGameEntry": "1"
+                    },
+                    "gpuDriverPrompt": {
+                        "enabled": "1",
+                        "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
+                    }
+                },
+                "RHIOptionSwitch": 1,
+                "RHIOptionList": [
+                    {
+                        "cmdOption": "",
+                        "isShow": 0,
+                        "text": {}
+                    },
+                    {
+                        "cmdOption": "-dx11",
+                        "isShow": 1,
+                        "text": {
+                            "zh-Hans": "使用DX11启动（游戏异常时选择）",
+                            "en": "Launch with DirectX 11 (in case of game anomalies)",
+                            "ja": "DX11で起動（不具合発生時に選択）",
+                            "ko": "DX11로 시작하기 (게임 에러 시 선택)",
+                            "zh-Hant": "使用DX11啟動（遊戲異常時選擇）",
+                            "ru": "Запустить с DirectX 11 (при возникновении проблем в игре)",
+                            "de": "Start mit DX11 (bei Anomalie)",
+                            "es": "Iniciar con DirectX 11 (si hay problemas)",
+                            "pt-BR": "Executar com DirectX 11 (em caso de anomalias no jogo)",
+                            "th": "ใช้ DX11 ในการเปิดเกม (ใช้ตอนเกมผิดปกติ)",
+                            "fr": "Démarrer en DX11 (à choisir en cas d'anomalie)"
+                        }
+                    }
+                ],
+                "commandSwitch": 1,
+                "commandList": [
+                    {
+                        "default": 0,
+                        "id": "945b1b04e6",
+                        "cmd": "-slno",
+                        "text": {
+                            "zh-Hans": "禁用DLSS（游戏异常时选择）"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "config": {
+        "keyFileCheckSwitch": 1,
+        "keyFileCheckList": [
+            "Client/Binaries/Win64/Client-Win64-Shipping.exe",
+            "Client/Binaries/Win64/Client-Win64-ShippingBase.dll",
+            "Wuthering Waves.exe",
+            "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
+        ],
+        "predownloadSwitch": 1,
+        "experiment": {
+            "res_check": {
+                "fileSizeCheckSwitch": "1",
+                "fileChunkCheckSwitch": "1",
+                "resValidCheckTimeOut": "10",
+                "fileCheckWhiteListConfig": "Client/Config/RTX.json:Engine/Plugins/Runtime/Nvidia/Streamline/Binaries/ThirdParty/Win64/sl.pcl.dll:Engine/Extras/Redist/en-us/UE4PrereqSetup_x64.exe:Client/Saved/"
+            },
+            "download": {
+                "downloadReadBlockTimeout": "30",
+                "downloadCdnSelectTestDuration": "5000"
+            },
+            "apply": {
+                "applyMethodFeature": "group"
+            },
+            "repair": {
+                "directoryIntegrityCheckList": "[{\"dir\":\"Client/Content/Paks\",\"exts\":[\"pak\",\"sig\"],\"recursive\":true}]",
+                "repairFileCheckWhiteListConfig": "Client/Saved/"
+            },
+            "mainButton": {
+                "exitGameEntry": "1"
+            },
+            "gpuDriverPrompt": {
+                "enabled": "1",
+                "rules": "[{\"ruleName\":\"strong-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":null,\"maxDriverVersion\":\"591.74\",\"promptType\":\"strong\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}},{\"ruleName\":\"weak-hit\",\"vendor\":\"NVIDIA\",\"gpuNameKeywords\":[\"GeForce\"],\"minDriverVersion\":\"591.86\",\"maxDriverVersion\":\"596.49\",\"promptType\":\"weak\",\"recommendDriverVersion\":\"621.14\",\"downloadUrls\":{\"zh-Hans\":\"https://www.nvidia.cn/drivers/\",\"en\":\"https://www.nvidia.com/en-us/drivers/\",\"ja\":\"https://www.nvidia.com/en-us/drivers/\",\"ko\":\"https://www.nvidia.com/en-us/drivers/\",\"zh-Hant\":\"https://www.nvidia.com/en-us/drivers/\",\"de\":\"https://www.nvidia.com/en-us/drivers/\",\"es\":\"https://www.nvidia.com/en-us/drivers/\",\"pt-BR\":\"https://www.nvidia.com/en-us/drivers/\",\"fr\":\"https://www.nvidia.com/en-us/drivers/\",\"th\":\"https://www.nvidia.com/en-us/drivers/\"}}]"
+            }
+        },
+        "fingerprints": [
+            "9736c5df5ac35c26ec884e1ad0e15342b54f17ad",
+            "9f03afee53588b763e37e897e575b88e2270d507",
+            "b63333a20684cc947195443809114156e9e9cd07"
+        ],
+        "commandSwitch": 1,
+        "commandList": [
+            {
+                "default": 0,
+                "id": "945b1b04e6",
+                "cmd": "-slno",
+                "text": {
+                    "zh-Hans": "禁用DLSS（游戏异常时选择）"
+                }
+            }
+        ],
+        "RHIOptionSwitch": 1,
+        "RHIOptionList": [
+            {
+                "cmdOption": "",
+                "isShow": 0,
+                "text": {}
+            },
+            {
+                "cmdOption": "-dx11",
+                "isShow": 1,
+                "text": {
+                    "zh-Hans": "使用DX11启动（游戏异常时选择）",
+                    "en": "Launch with DirectX 11 (in case of game anomalies)",
+                    "ja": "DX11で起動（不具合発生時に選択）",
+                    "ko": "DX11로 시작하기 (게임 에러 시 선택)",
+                    "zh-Hant": "使用DX11啟動（遊戲異常時選擇）",
+                    "ru": "Запустить с DirectX 11 (при возникновении проблем в игре)",
+                    "de": "Start mit DX11 (bei Anomalie)",
+                    "es": "Iniciar con DirectX 11 (si hay problemas)",
+                    "pt-BR": "Executar com DirectX 11 (em caso de anomalias no jogo)",
+                    "th": "ใช้ DX11 ในการเปิดเกม (ใช้ตอนเกมผิดปกติ)",
+                    "fr": "Démarrer en DX11 (à choisir en cas d'anomalie)"
+                }
+            }
+        ],
+        "resourceLevelHintSwitch": 1,
+        "resourceLevelHint": {
+            "zh-Hans": "https://mc.kurogames.com/main/news/detail/5478"
+        },
+        "functionCode": {
+            "background": "55e70d83ec9d454ebb8d06e0cc2fc29c"
+        }
+    },
+    "resourcesGray": {
+        "graySwitch": 0
+    },
+    "predownload": null
+}
